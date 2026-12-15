@@ -9,7 +9,7 @@ An isolated Security Operations Center (SOC) home lab built on **Security Onion 
 ```text
 +-----------------------------------------------------------------------+
 | Host Machine (Windows)                                                |
-|  └── Analyst Workstation: [https://192.168.14.3](https://192.168.14.3) (Host-Only Subnet)     |
+|  └── Analyst Workstation: (https://192.168.14.3) (Host-Only Subnet)     |
 +-----------------------------------+-----------------------------------+
                                     |
                      [Host-Only: 192.168.14.0/24]
