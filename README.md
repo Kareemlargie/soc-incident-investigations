@@ -1,12 +1,10 @@
 # Security Onion 2.4 SOC Home Lab & PCAP Threat Hunting
 
-An isolated Security Operations Center (SOC) home lab built on **Security Onion 2.4.190** in Oracle VirtualBox. This project demonstrates SIEM/NSM deployment, 3-NIC network segmentation, SaltStack troubleshooting, and CLI-based PCAP analysis using **Zeek** and **Suricata**.
-
----
+An isolated Security Operations Center (SOC) home lab built on **Security Onion 2.4.190** in Oracle VirtualBox.
+This project demonstrates SIEM/NSM deployment, 3-NIC network segmentation, SaltStack troubleshooting, and CLI-based PCAP analysis using Zeek and Suricata.
 
 ## Architecture & Network Topology
 
-```text
 +-----------------------------------------------------------------------+
 | Host Machine (Windows)                                                |
 |  └── Analyst Workstation: (https://192.168.14.3) (Host-Only Subnet)     |
